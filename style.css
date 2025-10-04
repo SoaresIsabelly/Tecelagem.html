@@ -1,0 +1,129 @@
+/* Estilos primordiais que governam todo o reino digital */
+body {
+    background-color: #fdf5e6; /* Cor de pergaminho antigo */
+    color: #5d4037; /* Tonalidade de terra escura */
+    font-family: 'Fauna One', serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* O estandarte que anuncia a chegada à página */
+.estandarte-real {
+    background-color: #8B4513; /* Marrom de sela de montaria */
+    color: #fff8dc; /* Branco do mais puro néctar */
+    text-align: center;
+    padding: 2rem 1rem;
+    text-shadow: 2px 2px 4px #000;
+}
+
+.estandarte-real h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+/* A galeria principal onde as maravilhas são exibidas */
+.galeria-principal {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.vitrine-de-maravilhas {
+    text-align: center;
+}
+
+.vitrine-de-maravilhas h2 {
+    font-family: 'Cinzel', serif;
+    font-size: 2rem;
+    border-bottom: 2px solid #8B4513;
+    display: inline-block;
+    padding-bottom: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+/* O arranjo das vitrines de produtos */
+.vitrine-de-maravilhas {
+    display: flex;
+    flex-wrap: wrap; /* Permite que os itens quebrem para a linha de baixo */
+    justify-content: center;
+    gap: 2rem; /* O espaço etéreo entre as joias */
+}
+
+/* A moldura de cada produto em exibição */
+.produto-card {
+    background: #fffaf0; /* Fundo de marfim polido */
+    border: 1px solid #d2b48c; /* Borda em tom de areia */
+    border-radius: 8px; /* Cantos suavizados pela brisa */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto-card:hover {
+    transform: translateY(-10px); /* O levitar ao toque do cursor */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.produto-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.produto-card h3 {
+    font-family: 'Cinzel', serif;
+    margin-top: auto;
+}
+
+.preco {
+    font-weight: bold;
+    color: #a0522d; /* Cor de canela */
+    font-size: 1.2rem;
+}
+
+/* O botão que sela o pacto de aquisição */
+.botao-de-aquisicao {
+    background-color: #a0522d;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 4px;
+    cursor: pointer; /* A mão que aponta para a escolha */
+    font-family: 'Cinzel', serif;
+    font-size: 1rem;
+    margin-top: 1rem;
+    transition: background-color 0.3s ease;
+}
+
+.botao-de-aquisicao:hover {
+    background-color: #5d4037; /* Escurece como a terra ao entardecer */
+}
+
+/* O decreto final no rodapé do reino */
+.rodape-do-reino {
+    text-align: center;
+    padding: 1.5rem;
+    margin-top: 2rem;
+    background-color: #d2b48c;
+    color: #5d4037;
+    font-size: 0.9rem;
+}
+
+/* DECRETOS DE RESPONSIVIDADE PARA ARCAS ELETRÔNICAS MENORES */
+@media (max-width: 768px) {
+    .estandarte-real h1 {
+        font-size: 2rem;
+    }
+
+    /* Em telas menores, os produtos se alinham em uma única coluna. */
+    .vitrine-de-maravilhas {
+        flex-direction: column;
+        align-items: center;
+    }
+}
